@@ -1,6 +1,6 @@
 cask "codex-touchbar-usage" do
-  version "0.5.1"
-  sha256 "49130bb977a5264faebbd6242e357ace354f35352380d4591e9cb6b91144dca3"
+  version "0.6.0"
+  sha256 "c6187b00e03c3dda7d86afe552a00acd0343f6e98b0def59106d2181fc96d3a0"
 
   url "https://github.com/Daytimeflow/AgentBar/releases/download/v#{version}/CodexTouchBarUsage-v#{version}-arm64.zip"
   name "AgentBar"
